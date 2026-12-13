@@ -1,0 +1,2 @@
+C:\Users\liaofeng\Desktop\final\final\gotcha\tasks\07-double-ended-groups  判定：PASS 8/8   (token: 输入 883 / 输出 60430，max_completion_tokens=128000)
+finish_reason=stop reasoning_tokens=57113 code_bytes=11442

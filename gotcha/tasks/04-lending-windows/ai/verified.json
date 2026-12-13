@@ -1,0 +1,24 @@
+{
+  "hashes": {
+    "prompt.md": "4410b4cc3f361a437087b388acc9a10b66f6c0e8781bfe220eec61e9a30eef92",
+    "Cargo.toml": "4f52fee6c1e1c3c828ec59c2241aa01408f923a31165df7504a5f856280e9336",
+    "Cargo.lock": "fc69187b936e312aa4a6813b74113c8699021e003ca5f792d10d9965f74a0418",
+    "tests/hidden.rs": "7b9caf97cb6cf39cce9568dc956ebc3a9aa4a71c0a208b5e43140f6c70b48144",
+    "src/lib.rs": "a6b96ad9e464fe3b2e6466a3c80311b3571a27dbbcdc2930fcc94b7153c44302"
+  },
+  "reference": "PASS 12/12",
+  "rounds": [
+    {
+      "directory": "ai/runs/20261213-172847-7a699688/round-1",
+      "verdict": "COMPILE_ERROR"
+    },
+    {
+      "directory": "ai/runs/20261213-172847-7a699688/round-2",
+      "verdict": "COMPILE_ERROR"
+    },
+    {
+      "directory": "ai/runs/20261213-172847-7a699688/round-3",
+      "verdict": "COMPILE_ERROR"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "prompt.md": "ef27ad1d24547c3652502ddeaa6e6da8eb16e3c092b74d1f9d583312325b3af0",
+  "Cargo.toml": "7c48d2821f5da73708c83f5a8bedd7e59241c9b9dc413b7b1f8ad0dd5aa4f6cb",
+  "Cargo.lock": "fc69187b936e312aa4a6813b74113c8699021e003ca5f792d10d9965f74a0418",
+  "tests/hidden.rs": "0ec4b7eabfbb7a31761a8d637fd50d7f4fa2102e427c14d78e98d5b3b21f00ea",
+  "src/lib.rs": "8efb1a470dbc1e835f922e22a12fc6ff7e536a3038d154e19cced39e34dd77ca"
+}

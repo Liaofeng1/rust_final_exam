@@ -1,0 +1,2 @@
+C:\Users\liaofeng\Desktop\final\final\gotcha\tasks\08-type-max  判定：PASS 3/3   (token: 输入 347 / 输出 9371，max_completion_tokens=128000)
+finish_reason=stop reasoning_tokens=9013 code_bytes=1062

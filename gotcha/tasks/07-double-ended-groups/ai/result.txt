@@ -1,0 +1,397 @@
+COMPILE_ERROR
+
+error[E0507]: cannot move out of `self.front` as enum variant `Some` which is behind a mutable reference
+   --> src\lib.rs:238:26
+    |
+238 |         if let Some(g) = self.front {
+    |                     -    ^^^^^^^^^^
+    |                     |
+    |                     data moved here because `g` has type `Group<'_, T>`, which does not implement the `Copy` trait
+    |
+help: consider borrowing the pattern binding
+    |
+238 |         if let Some(ref g) = self.front {
+    |                     +++
+
+error[E0382]: use of moved value: `g`
+   --> src\lib.rs:241:25
+    |
+238 |         if let Some(g) = self.front {
+    |                     - move occurs because `g` has type `Group<'_, T>`, which does not implement the `Copy` trait
+239 |             self.front = None;
+240 |             self.pop_front(g);
+    |                            - value moved here
+241 |             return Some(g);
+    |                         ^ value used here after move
+    |
+note: consider changing this parameter type in method `pop_front` to borrow instead if owning the value isn't necessary
+   --> src\lib.rs:203:32
+    |
+203 |     fn pop_front(&mut self, g: Group<'a, T>) {
+    |        ---------               ^^^^^^^^^^^^ this parameter takes ownership of the value
+    |        |
+    |        in this method
+note: if all bounds were met, you could clone the value
+   --> src\lib.rs:6:1
+    |
+  5 | #[derive(Clone, Copy, Debug, PartialEq, Eq)]
+    |          ----- derived `Clone` adds implicit bounds on type parameters
+  6 | pub struct Group<'a, T> {
+    | ^^^^^^^^^^^^^^^^^^^^^-^
+    |                      |
+    |                      introduces an implicit `T: Clone` bound
+...
+240 |             self.pop_front(g);
+    |                            - you could clone this value
+    = help: consider manually implementing `Clone` to avoid undesired bounds
+
+error[E0507]: cannot move out of `self.back` as enum variant `Some` which is behind a mutable reference
+   --> src\lib.rs:244:26
+    |
+244 |         if let Some(h) = self.back {
+    |                     -    ^^^^^^^^^
+    |                     |
+    |                     data moved here because `h` has type `Group<'_, T>`, which does not implement the `Copy` trait
+    |
+help: consider borrowing the pattern binding
+    |
+244 |         if let Some(ref h) = self.back {
+    |                     +++
+
+error[E0382]: use of moved value: `h`
+   --> src\lib.rs:248:29
+    |
+244 |         if let Some(h) = self.back {
+    |                     - move occurs because `h` has type `Group<'_, T>`, which does not implement the `Copy` trait
+...
+247 |                 self.pop_front(h);
+    |                                - value moved here
+248 |                 return Some(h);
+    |                             ^ value used here after move
+    |
+note: consider changing this parameter type in method `pop_front` to borrow instead if owning the value isn't necessary
+   --> src\lib.rs:203:32
+    |
+203 |     fn pop_front(&mut self, g: Group<'a, T>) {
+    |        ---------               ^^^^^^^^^^^^ this parameter takes ownership of the value
+    |        |
+    |        in this method
+note: if all bounds were met, you could clone the value
+   --> src\lib.rs:6:1
+    |
+  5 | #[derive(Clone, Copy, Debug, PartialEq, Eq)]
+    |          ----- derived `Clone` adds implicit bounds on type parameters
+  6 | pub struct Group<'a, T> {
+    | ^^^^^^^^^^^^^^^^^^^^^-^
+    |                      |
+    |                      introduces an implicit `T: Clone` bound
+...
+247 |                 self.pop_front(h);
+    |                                - you could clone this value
+    = help: consider manually implementing `Clone` to avoid undesired bounds
+
+error[E0382]: use of moved value: `g`
+   --> src\lib.rs:255:14
+    |
+253 |         let g = front_group(left, right, &mut self.compare)?;
+    |             - move occurs because `g` has type `Group<'_, T>`, which does not implement the `Copy` trait
+254 |         self.pop_front(g);
+    |                        - value moved here
+255 |         Some(g)
+    |              ^ value used here after move
+    |
+note: consider changing this parameter type in method `pop_front` to borrow instead if owning the value isn't necessary
+   --> src\lib.rs:203:32
+    |
+203 |     fn pop_front(&mut self, g: Group<'a, T>) {
+    |        ---------               ^^^^^^^^^^^^ this parameter takes ownership of the value
+    |        |
+    |        in this method
+note: if all bounds were met, you could clone the value
+   --> src\lib.rs:6:1
+    |
+  5 | #[derive(Clone, Copy, Debug, PartialEq, Eq)]
+    |          ----- derived `Clone` adds implicit bounds on type parameters
+  6 | pub struct Group<'a, T> {
+    | ^^^^^^^^^^^^^^^^^^^^^-^
+    |                      |
+    |                      introduces an implicit `T: Clone` bound
+...
+254 |         self.pop_front(g);
+    |                        - you could clone this value
+    = help: consider manually implementing `Clone` to avoid undesired bounds
+
+error[E0507]: cannot move out of `self.back` as enum variant `Some` which is behind a mutable reference
+   --> src\lib.rs:263:26
+    |
+263 |         if let Some(h) = self.back {
+    |                     -    ^^^^^^^^^
+    |                     |
+    |                     data moved here because `h` has type `Group<'_, T>`, which does not implement the `Copy` trait
+    |
+help: consider borrowing the pattern binding
+    |
+263 |         if let Some(ref h) = self.back {
+    |                     +++
+
+error[E0382]: use of moved value: `h`
+   --> src\lib.rs:266:25
+    |
+263 |         if let Some(h) = self.back {
+    |                     - move occurs because `h` has type `Group<'_, T>`, which does not implement the `Copy` trait
+264 |             self.back = None;
+265 |             self.pop_back(h);
+    |                           - value moved here
+266 |             return Some(h);
+    |                         ^ value used here after move
+    |
+note: consider changing this parameter type in method `pop_back` to borrow instead if owning the value isn't necessary
+   --> src\lib.rs:218:31
+    |
+218 |     fn pop_back(&mut self, g: Group<'a, T>) {
+    |        --------               ^^^^^^^^^^^^ this parameter takes ownership of the value
+    |        |
+    |        in this method
+note: if all bounds were met, you could clone the value
+   --> src\lib.rs:6:1
+    |
+  5 | #[derive(Clone, Copy, Debug, PartialEq, Eq)]
+    |          ----- derived `Clone` adds implicit bounds on type parameters
+  6 | pub struct Group<'a, T> {
+    | ^^^^^^^^^^^^^^^^^^^^^-^
+    |                      |
+    |                      introduces an implicit `T: Clone` bound
+...
+265 |             self.pop_back(h);
+    |                           - you could clone this value
+    = help: consider manually implementing `Clone` to avoid undesired bounds
+
+error[E0507]: cannot move out of `self.front` as enum variant `Some` which is behind a mutable reference
+   --> src\lib.rs:268:26
+    |
+268 |         if let Some(g) = self.front {
+    |                     -    ^^^^^^^^^^
+    |                     |
+    |                     data moved here because `g` has type `Group<'_, T>`, which does not implement the `Copy` trait
+    |
+help: consider borrowing the pattern binding
+    |
+268 |         if let Some(ref g) = self.front {
+    |                     +++
+
+error[E0382]: use of moved value: `g`
+   --> src\lib.rs:272:29
+    |
+268 |         if let Some(g) = self.front {
+    |                     - move occurs because `g` has type `Group<'_, T>`, which does not implement the `Copy` trait
+...
+271 |                 self.pop_back(g);
+    |                               - value moved here
+272 |                 return Some(g);
+    |                             ^ value used here after move
+    |
+note: consider changing this parameter type in method `pop_back` to borrow instead if owning the value isn't necessary
+   --> src\lib.rs:218:31
+    |
+218 |     fn pop_back(&mut self, g: Group<'a, T>) {
+    |        --------               ^^^^^^^^^^^^ this parameter takes ownership of the value
+    |        |
+    |        in this method
+note: if all bounds were met, you could clone the value
+   --> src\lib.rs:6:1
+    |
+  5 | #[derive(Clone, Copy, Debug, PartialEq, Eq)]
+    |          ----- derived `Clone` adds implicit bounds on type parameters
+  6 | pub struct Group<'a, T> {
+    | ^^^^^^^^^^^^^^^^^^^^^-^
+    |                      |
+    |                      introduces an implicit `T: Clone` bound
+...
+271 |                 self.pop_back(g);
+    |                               - you could clone this value
+    = help: consider manually implementing `Clone` to avoid undesired bounds
+
+error[E0382]: use of moved value: `h`
+   --> src\lib.rs:279:14
+    |
+277 |         let h = back_group(left, right, &mut self.compare)?;
+    |             - move occurs because `h` has type `Group<'_, T>`, which does not implement the `Copy` trait
+278 |         self.pop_back(h);
+    |                       - value moved here
+279 |         Some(h)
+    |              ^ value used here after move
+    |
+note: consider changing this parameter type in method `pop_back` to borrow instead if owning the value isn't necessary
+   --> src\lib.rs:218:31
+    |
+218 |     fn pop_back(&mut self, g: Group<'a, T>) {
+    |        --------               ^^^^^^^^^^^^ this parameter takes ownership of the value
+    |        |
+    |        in this method
+note: if all bounds were met, you could clone the value
+   --> src\lib.rs:6:1
+    |
+  5 | #[derive(Clone, Copy, Debug, PartialEq, Eq)]
+    |          ----- derived `Clone` adds implicit bounds on type parameters
+  6 | pub struct Group<'a, T> {
+    | ^^^^^^^^^^^^^^^^^^^^^-^
+    |                      |
+    |                      introduces an implicit `T: Clone` bound
+...
+278 |         self.pop_back(h);
+    |                       - you could clone this value
+    = help: consider manually implementing `Clone` to avoid undesired bounds
+
+error[E0507]: cannot move out of `self.front` as enum variant `Some` which is behind a mutable reference
+   --> src\lib.rs:288:26
+    |
+288 |         if let Some(g) = self.front {
+    |                     -    ^^^^^^^^^^
+    |                     |
+    |                     data moved here because `g` has type `Group<'_, T>`, which does not implement the `Copy` trait
+    |
+help: consider borrowing the pattern binding
+    |
+288 |         if let Some(ref g) = self.front {
+    |                     +++
+
+error[E0507]: cannot move out of `self.back` as enum variant `Some` which is behind a mutable reference
+   --> src\lib.rs:291:26
+    |
+291 |         if let Some(h) = self.back {
+    |                     -    ^^^^^^^^^
+    |                     |
+    |                     data moved here because `h` has type `Group<'_, T>`, which does not implement the `Copy` trait
+    |
+help: consider borrowing the pattern binding
+    |
+291 |         if let Some(ref h) = self.back {
+    |                     +++
+
+error[E0382]: use of moved value: `h`
+   --> src\lib.rs:294:29
+    |
+291 |         if let Some(h) = self.back {
+    |                     - move occurs because `h` has type `Group<'_, T>`, which does not implement the `Copy` trait
+292 |             if self.spans_all(&h) {
+293 |                 self.front = Some(h);
+    |                                   - value moved here
+294 |                 return Some(h);
+    |                             ^ value used here after move
+    |
+note: if all bounds were met, you could clone the value
+   --> src\lib.rs:6:1
+    |
+  5 | #[derive(Clone, Copy, Debug, PartialEq, Eq)]
+    |          ----- derived `Clone` adds implicit bounds on type parameters
+  6 | pub struct Group<'a, T> {
+    | ^^^^^^^^^^^^^^^^^^^^^-^
+    |                      |
+    |                      introduces an implicit `T: Clone` bound
+...
+293 |                 self.front = Some(h);
+    |                                   - you could clone this value
+    = help: consider manually implementing `Clone` to avoid undesired bounds
+
+error[E0382]: use of moved value: `g`
+   --> src\lib.rs:301:14
+    |
+299 |         let g = front_group(left, right, &mut self.compare)?;
+    |             - move occurs because `g` has type `Group<'_, T>`, which does not implement the `Copy` trait
+300 |         self.front = Some(g);
+    |                           - value moved here
+301 |         Some(g)
+    |              ^ value used here after move
+    |
+note: if all bounds were met, you could clone the value
+   --> src\lib.rs:6:1
+    |
+  5 | #[derive(Clone, Copy, Debug, PartialEq, Eq)]
+    |          ----- derived `Clone` adds implicit bounds on type parameters
+  6 | pub struct Group<'a, T> {
+    | ^^^^^^^^^^^^^^^^^^^^^-^
+    |                      |
+    |                      introduces an implicit `T: Clone` bound
+...
+300 |         self.front = Some(g);
+    |                           - you could clone this value
+    = help: consider manually implementing `Clone` to avoid undesired bounds
+
+error[E0507]: cannot move out of `self.back` as enum variant `Some` which is behind a mutable reference
+   --> src\lib.rs:310:26
+    |
+310 |         if let Some(h) = self.back {
+    |                     -    ^^^^^^^^^
+    |                     |
+    |                     data moved here because `h` has type `Group<'_, T>`, which does not implement the `Copy` trait
+    |
+help: consider borrowing the pattern binding
+    |
+310 |         if let Some(ref h) = self.back {
+    |                     +++
+
+error[E0507]: cannot move out of `self.front` as enum variant `Some` which is behind a mutable reference
+   --> src\lib.rs:313:26
+    |
+313 |         if let Some(g) = self.front {
+    |                     -    ^^^^^^^^^^
+    |                     |
+    |                     data moved here because `g` has type `Group<'_, T>`, which does not implement the `Copy` trait
+    |
+help: consider borrowing the pattern binding
+    |
+313 |         if let Some(ref g) = self.front {
+    |                     +++
+
+error[E0382]: use of moved value: `g`
+   --> src\lib.rs:316:29
+    |
+313 |         if let Some(g) = self.front {
+    |                     - move occurs because `g` has type `Group<'_, T>`, which does not implement the `Copy` trait
+314 |             if self.spans_all(&g) {
+315 |                 self.back = Some(g);
+    |                                  - value moved here
+316 |                 return Some(g);
+    |                             ^ value used here after move
+    |
+note: if all bounds were met, you could clone the value
+   --> src\lib.rs:6:1
+    |
+  5 | #[derive(Clone, Copy, Debug, PartialEq, Eq)]
+    |          ----- derived `Clone` adds implicit bounds on type parameters
+  6 | pub struct Group<'a, T> {
+    | ^^^^^^^^^^^^^^^^^^^^^-^
+    |                      |
+    |                      introduces an implicit `T: Clone` bound
+...
+315 |                 self.back = Some(g);
+    |                                  - you could clone this value
+    = help: consider manually implementing `Clone` to avoid undesired bounds
+
+error[E0382]: use of moved value: `h`
+   --> src\lib.rs:323:14
+    |
+321 |         let h = back_group(left, right, &mut self.compare)?;
+    |             - move occurs because `h` has type `Group<'_, T>`, which does not implement the `Copy` trait
+322 |         self.back = Some(h);
+    |                          - value moved here
+323 |         Some(h)
+    |              ^ value used here after move
+    |
+note: if all bounds were met, you could clone the value
+   --> src\lib.rs:6:1
+    |
+  5 | #[derive(Clone, Copy, Debug, PartialEq, Eq)]
+    |          ----- derived `Clone` adds implicit bounds on type parameters
+  6 | pub struct Group<'a, T> {
+    | ^^^^^^^^^^^^^^^^^^^^^-^
+    |                      |
+    |                      introduces an implicit `T: Clone` bound
+...
+322 |         self.back = Some(h);
+    |                          - you could clone this value
+    = help: consider manually implementing `Clone` to avoid undesired bounds
+
+Some errors have detailed explanations: E0382, E0507.
+For more information about an error, try `rustc --explain E0382`.
+error: could not compile `task` (lib) due to 18 previous errors

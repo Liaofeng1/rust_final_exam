@@ -1,0 +1,21 @@
+COMPILE_ERROR
+
+error[E0433]: cannot find module or crate `core` in this scope
+  --> src\lib.rs:17:21
+   |
+17 | pub struct S<N>(pub core::marker::PhantomData<N>);
+   |                     ^^^^ use of unresolved module or unlinked crate `core`
+   |
+   = help: if you wanted to use a crate named `core`, use `cargo add core` to add it to your `Cargo.toml`
+help: consider importing this module
+   |
+10 + use core::marker;
+   |
+help: if you import `marker`, refer to it directly
+   |
+17 - pub struct S<N>(pub core::marker::PhantomData<N>);
+17 + pub struct S<N>(pub marker::PhantomData<N>);
+   |
+
+For more information about this error, try `rustc --explain E0433`.
+error: could not compile `task` (lib) due to 1 previous error

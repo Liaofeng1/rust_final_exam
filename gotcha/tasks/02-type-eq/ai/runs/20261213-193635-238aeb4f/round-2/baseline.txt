@@ -1,0 +1,2 @@
+C:\Users\liaofeng\Desktop\final\final\gotcha\tasks\02-type-eq  判定：COMPILE_ERROR   (token: 输入 389 / 输出 16403，max_completion_tokens=128000)
+finish_reason=stop reasoning_tokens=15927 code_bytes=1502

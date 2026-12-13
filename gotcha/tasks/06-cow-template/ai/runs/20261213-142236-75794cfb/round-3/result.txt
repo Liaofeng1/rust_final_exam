@@ -1,0 +1,41 @@
+TEST_FAIL 2/5
+
+
+running 5 tests
+. 1/5
+zero_allocation_threshold_and_error_precedence --- FAILED
+. 3/5
+names_from_one_piece_borrow_even_at_boundary --- FAILED
+lookup_order_and_token_splits --- FAILED
+
+failures:
+
+---- zero_allocation_threshold_and_error_precedence stdout ----
+
+thread 'zero_allocation_threshold_and_error_precedence' (38848) panicked at tests\hidden.rs:97:9:
+assertion failed: matches!(res, Ok(Cow::Borrowed("ok")))
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- names_from_one_piece_borrow_even_at_boundary stdout ----
+
+thread 'names_from_one_piece_borrow_even_at_boundary' (46484) panicked at tests\hidden.rs:75:13:
+assertion `left == right` failed
+  left: 0x1633b6b0200
+ right: 0x1633b6a2310
+
+---- lookup_order_and_token_splits stdout ----
+
+thread 'lookup_order_and_token_splits' (46312) panicked at tests\hidden.rs:136:14:
+called `Result::unwrap()` on an `Err` value: RenderError { offset: 7, kind: InvalidName }
+
+
+failures:
+    lookup_order_and_token_splits
+    names_from_one_piece_borrow_even_at_boundary
+    zero_allocation_threshold_and_error_precedence
+
+test result: FAILED. 2 passed; 3 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `--test hidden`
+error: 1 target failed:
+    `--test hidden`

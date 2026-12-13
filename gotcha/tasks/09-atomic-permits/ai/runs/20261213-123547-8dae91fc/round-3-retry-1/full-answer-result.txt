@@ -1,0 +1,40 @@
+COMPILE_ERROR
+
+   Compiling task v0.1.0 (C:\Users\liaofeng\AppData\Local\Temp\tmpqdqgjsfc)
+error: local ambiguity when calling macro `with_permits`: multiple parsing options: built-in NTs tt ('head') or 1 other option.
+   --> tests\hidden.rs:217:64
+    |
+217 |     let result = renamed::with_permits! { let value=(&pool,1); => {
+    |                                                                ^^
+
+error: local ambiguity when calling macro `with_permits`: multiple parsing options: built-in NTs tt ('head') or 1 other option.
+   --> tests\hidden.rs:205:9
+    |
+205 |         =>{if calls==2 {break 19}}else{panic!("acquire should succeed")}};
+    |         ^^
+
+error: local ambiguity when calling macro `with_permits`: multiple parsing options: built-in NTs tt ('head') or 1 other option.
+   --> tests\hidden.rs:196:68
+    |
+196 |         with_permits! {let _a=(p,1);let _b=(p,Err::<usize,u8>(7)?);=>{Ok(2)}else{Ok(-1)}}
+    |                                                                    ^^
+
+error: local ambiguity when calling macro `with_permits`: multiple parsing options: built-in NTs tt ('head') or 1 other option.
+   --> tests\hidden.rs:189:43
+    |
+189 |     let v: Option<usize> = with_permits! {=>{None}else{panic!("unreachable")}};
+    |                                           ^^
+
+error: local ambiguity when calling macro `with_permits`: multiple parsing options: built-in NTs tt ('head') or 1 other option.
+   --> tests\hidden.rs:186:26
+    |
+186 |        let mut p=(&a,2); =>{ let q=p.split(1).unwrap();(p,q) } else {panic!("unexpected")}
+    |                          ^^
+
+error: local ambiguity when calling macro `with_permits`: multiple parsing options: built-in NTs tt ('head') or 1 other option.
+   --> tests\hidden.rs:181:9
+    |
+181 |         => {Some(11)} else {assert_eq!(a.snapshot(),(2,0));None}
+    |         ^^
+
+error: could not compile `task` (test "hidden") due to 6 previous errors

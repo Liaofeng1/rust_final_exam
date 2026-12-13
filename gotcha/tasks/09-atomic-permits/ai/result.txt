@@ -1,0 +1,17 @@
+COMPILE_ERROR
+
+   Compiling task v0.1.0 (C:\Users\liaofeng\AppData\Local\Temp\tmpziki7elq)
+error[E0695]: unlabeled `continue` inside of a labeled block
+   --> tests\hidden.rs:204:80
+    |
+204 |         let _: () = with_permits! {let _x=(&pool,1);let _y=(&pool,if calls==1 {continue}else{1});
+    |                                                                                ^^^^^^^^ `continue` statements that would diverge to or through a labeled block need to bear a label
+
+error[E0695]: unlabeled `break` inside of a labeled block
+   --> tests\hidden.rs:205:25
+    |
+205 |         =>{if calls==2 {break 19}}else{panic!("acquire should succeed")}};
+    |                         ^^^^^^^^ `break` statements that would diverge to or through a labeled block need to bear a label
+
+For more information about this error, try `rustc --explain E0695`.
+error: could not compile `task` (test "hidden") due to 2 previous errors

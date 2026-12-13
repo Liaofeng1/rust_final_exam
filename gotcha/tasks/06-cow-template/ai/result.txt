@@ -1,0 +1,26 @@
+TEST_FAIL 4/5
+
+
+running 5 tests
+... 3/5
+names_from_one_piece_borrow_even_at_boundary --- FAILED
+.
+failures:
+
+---- names_from_one_piece_borrow_even_at_boundary stdout ----
+
+thread 'names_from_one_piece_borrow_even_at_boundary' (45368) panicked at tests\hidden.rs:75:13:
+assertion `left == right` failed
+  left: 0x1946d03fbc0
+ right: 0x1946d0408a0
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    names_from_one_piece_borrow_even_at_boundary
+
+test result: FAILED. 4 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `--test hidden`
+error: 1 target failed:
+    `--test hidden`

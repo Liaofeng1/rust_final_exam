@@ -1,0 +1,26 @@
+COMPILE_ERROR
+
+error[E0433]: cannot find module or crate `core` in this scope
+ --> src\lib.rs:5:5
+  |
+5 | use core::option::Option;
+  |     ^^^^ use of unresolved module or unlinked crate `core`
+  |
+  = help: if you wanted to use a crate named `core`, use `cargo add core` to add it to your `Cargo.toml`
+
+error[E0433]: cannot find module or crate `core` in this scope
+ --> src\lib.rs:6:5
+  |
+6 | use core::option::Option::{None, Some};
+  |     ^^^^ use of unresolved module or unlinked crate `core`
+  |
+  = help: if you wanted to use a crate named `core`, use `cargo add core` to add it to your `Cargo.toml`
+
+error[E0433]: cannot find module or crate `core` in this scope
+   --> src\lib.rs:101:13
+    |
+101 |             core::panic!("WindowsMut::split_at: at is greater than len()");
+    |             ^^^^ use of unresolved module or unlinked crate `core`
+
+For more information about this error, try `rustc --explain E0433`.
+error: could not compile `task` (lib) due to 3 previous errors

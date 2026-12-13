@@ -1,0 +1,2 @@
+C:\Users\liaofeng\Desktop\final\final\gotcha\tasks\05-utf8-stream  判定：PASS 9/9   (token: 输入 1178 / 输出 43871，max_completion_tokens=128000)
+finish_reason=stop reasoning_tokens=38986 code_bytes=18483

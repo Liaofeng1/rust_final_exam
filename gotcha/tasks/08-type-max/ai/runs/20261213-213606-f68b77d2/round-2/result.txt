@@ -1,0 +1,12 @@
+COMPILE_ERROR
+
+error[E0433]: cannot find module or crate `core` in this scope
+  --> src\lib.rs:11:5
+   |
+11 | use core::marker::PhantomData;
+   |     ^^^^ use of unresolved module or unlinked crate `core`
+   |
+   = help: if you wanted to use a crate named `core`, use `cargo add core` to add it to your `Cargo.toml`
+
+For more information about this error, try `rustc --explain E0433`.
+error: could not compile `task` (lib) due to 1 previous error

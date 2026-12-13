@@ -1,0 +1,10 @@
+COMPILE_ERROR
+
+error[E0030]: lower bound for range pattern must be less than or equal to upper bound
+   --> src\lib.rs:219:63
+    |
+219 |                     0xC2..=0xDF | 0xE1..=0xEC | 0xEE..=0xEF | 0xF1..=0xBF => {
+    |                                                               ^^^^^^^^^^^ lower bound larger than upper bound
+
+For more information about this error, try `rustc --explain E0030`.
+error: could not compile `task` (lib) due to 1 previous error

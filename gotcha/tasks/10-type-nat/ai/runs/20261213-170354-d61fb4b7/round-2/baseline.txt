@@ -1,0 +1,2 @@
+C:\Users\liaofeng\Desktop\final\final\gotcha\tasks\10-type-nat  判定：COMPILE_ERROR   (token: 输入 393 / 输出 23250，max_completion_tokens=128000)
+finish_reason=stop reasoning_tokens=22689 code_bytes=1617

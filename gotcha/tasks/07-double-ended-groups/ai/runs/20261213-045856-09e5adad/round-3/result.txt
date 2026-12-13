@@ -1,0 +1,30 @@
+COMPILE_ERROR
+
+error[E0277]: the size for values of type `[T]` cannot be known at compilation time
+   --> src\lib.rs:329:28
+    |
+329 |             .field("left", &left[self.l_lo..self.l_hi])
+    |                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^ doesn't have a size known at compile-time
+    |
+    = help: the trait `Sized` is not implemented for `[T]`
+    = note: required for the cast from `&[T]` to `&dyn Debug`
+help: consider borrowing the value, since `&&[T]` can be coerced into `&dyn Debug`
+    |
+329 |             .field("left", &&left[self.l_lo..self.l_hi])
+    |                            +
+
+error[E0277]: the size for values of type `[T]` cannot be known at compilation time
+   --> src\lib.rs:330:29
+    |
+330 |             .field("right", &right[self.r_lo..self.r_hi])
+    |                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^ doesn't have a size known at compile-time
+    |
+    = help: the trait `Sized` is not implemented for `[T]`
+    = note: required for the cast from `&[T]` to `&dyn Debug`
+help: consider borrowing the value, since `&&[T]` can be coerced into `&dyn Debug`
+    |
+330 |             .field("right", &&right[self.r_lo..self.r_hi])
+    |                             +
+
+For more information about this error, try `rustc --explain E0277`.
+error: could not compile `task` (lib) due to 2 previous errors

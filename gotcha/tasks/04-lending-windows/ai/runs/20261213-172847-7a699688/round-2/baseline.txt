@@ -1,0 +1,2 @@
+C:\Users\liaofeng\Desktop\final\final\gotcha\tasks\04-lending-windows  判定：COMPILE_ERROR   (token: 输入 852 / 输出 26393，max_completion_tokens=128000)
+finish_reason=stop reasoning_tokens=25447 code_bytes=3559

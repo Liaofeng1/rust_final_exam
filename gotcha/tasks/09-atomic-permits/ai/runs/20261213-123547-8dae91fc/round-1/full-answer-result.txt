@@ -1,0 +1,20 @@
+PASS 10/10
+
+
+running 10 tests
+test acquisition_macro_preserves_enclosing_return_question_mark_and_unlabeled_loop_control ... ok
+test acquisition_macro_rolls_back_before_fallback_and_preserves_nested_optional_values ... ok
+test exchanges_handle_mixed_pools_overflow_and_empty_arrays ... ok
+test macro_expansion_is_hygienic_under_shadowing_and_nesting ... ok
+test equal_capacity_is_not_equal_pool_identity ... ok
+test handles_maximum_fields_and_invalid_arguments_without_wrapping ... ok
+test a_partial_split_can_leave_its_thread_before_the_rest_is_released ... ok
+test splitting_and_merging_transfer_ownership_without_releasing_budget ... ok
+test exchanging_a_full_budget_never_temporarily_frees_units ... ok
+test acquire_and_shrink_cannot_both_win_from_the_same_empty_pool ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Compiling task v0.1.0 (C:\Users\liaofeng\AppData\Local\Temp\tmp_l0cax5v)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.49s
+     Running tests\hidden.rs (target\debug\deps\hidden-c26a51f5f124ecd0.exe)

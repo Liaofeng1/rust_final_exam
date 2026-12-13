@@ -1,0 +1,12 @@
+COMPILE_ERROR
+
+error: expected item after doc comment
+   --> src\lib.rs:290:1
+    |
+288 | / /// 在调用者控制流中批量借用不同池的配额。
+289 | | ///
+    | |___- other attributes here
+290 |   /// 
+    |   ^^^^ this doc comment doesn't document anything
+
+error: could not compile `task` (lib) due to 1 previous error

@@ -1,0 +1,25 @@
+TEST_FAIL 7/8
+
+
+running 8 tests
+... 3/8
+joins_multiple_fragments_and_treats_lone_dollar_as_text --- FAILED
+....
+failures:
+
+---- joins_multiple_fragments_and_treats_lone_dollar_as_text stdout ----
+
+thread 'joins_multiple_fragments_and_treats_lone_dollar_as_text' (40484) panicked at tests\hidden.rs:40:5:
+assertion failed: matches!(render("一$中", |_| panic!("no variable")).unwrap(),
+    Cow::Borrowed("一$中"))
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    joins_multiple_fragments_and_treats_lone_dollar_as_text
+
+test result: FAILED. 7 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+error: test failed, to rerun pass `--test hidden`
+error: 1 target failed:
+    `--test hidden`

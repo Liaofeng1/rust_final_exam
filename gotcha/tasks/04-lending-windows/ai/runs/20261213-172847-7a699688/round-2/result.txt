@@ -1,0 +1,129 @@
+COMPILE_ERROR
+
+error[E0433]: cannot find module or crate `core` in this scope
+  --> src\lib.rs:70:13
+   |
+70 |             core::panic!(
+   |             ^^^^ use of unresolved module or unlinked crate `core`
+
+error[E0433]: cannot find module or crate `core` in this scope
+  --> src\lib.rs:12:27
+   |
+12 |     fn next(&mut self) -> core::option::Option<Self::Item<'_>>;
+   |                           ^^^^ use of unresolved module or unlinked crate `core`
+   |
+   = help: if you wanted to use a crate named `core`, use `cargo add core` to add it to your `Cargo.toml`
+help: consider importing this module
+   |
+ 7 + use core::option;
+   |
+help: if you import `option`, refer to it directly
+   |
+12 -     fn next(&mut self) -> core::option::Option<Self::Item<'_>>;
+12 +     fn next(&mut self) -> option::Option<Self::Item<'_>>;
+   |
+
+error[E0433]: cannot find module or crate `core` in this scope
+  --> src\lib.rs:47:36
+   |
+47 |     pub fn next_back(&mut self) -> core::option::Option<&mut [T]> {
+   |                                    ^^^^ use of unresolved module or unlinked crate `core`
+   |
+   = help: if you wanted to use a crate named `core`, use `cargo add core` to add it to your `Cargo.toml`
+help: consider importing this module
+   |
+ 7 + use core::option;
+   |
+help: if you import `option`, refer to it directly
+   |
+47 -     pub fn next_back(&mut self) -> core::option::Option<&mut [T]> {
+47 +     pub fn next_back(&mut self) -> option::Option<&mut [T]> {
+   |
+
+error[E0433]: cannot find module or crate `core` in this scope
+  --> src\lib.rs:49:20
+   |
+49 |             return core::option::Option::None;
+   |                    ^^^^ use of unresolved module or unlinked crate `core`
+   |
+   = help: if you wanted to use a crate named `core`, use `cargo add core` to add it to your `Cargo.toml`
+help: consider importing this enum
+   |
+ 7 + use core::option::Option;
+   |
+help: if you import `Option`, refer to it directly
+   |
+49 -             return core::option::Option::None;
+49 +             return Option::None;
+   |
+
+error[E0433]: cannot find module or crate `core` in this scope
+  --> src\lib.rs:54:9
+   |
+54 |         core::option::Option::Some(&mut self.data[end..end + width])
+   |         ^^^^ use of unresolved module or unlinked crate `core`
+   |
+   = help: if you wanted to use a crate named `core`, use `cargo add core` to add it to your `Cargo.toml`
+help: consider importing this enum
+   |
+ 7 + use core::option::Option;
+   |
+help: if you import `Option`, refer to it directly
+   |
+54 -         core::option::Option::Some(&mut self.data[end..end + width])
+54 +         Option::Some(&mut self.data[end..end + width])
+   |
+
+error[E0433]: cannot find module or crate `core` in this scope
+   --> src\lib.rs:101:27
+    |
+101 |     fn next(&mut self) -> core::option::Option<Self::Item<'_>> {
+    |                           ^^^^ use of unresolved module or unlinked crate `core`
+    |
+    = help: if you wanted to use a crate named `core`, use `cargo add core` to add it to your `Cargo.toml`
+help: consider importing this module
+    |
+  7 + use core::option;
+    |
+help: if you import `option`, refer to it directly
+    |
+101 -     fn next(&mut self) -> core::option::Option<Self::Item<'_>> {
+101 +     fn next(&mut self) -> option::Option<Self::Item<'_>> {
+    |
+
+error[E0433]: cannot find module or crate `core` in this scope
+   --> src\lib.rs:103:20
+    |
+103 |             return core::option::Option::None;
+    |                    ^^^^ use of unresolved module or unlinked crate `core`
+    |
+    = help: if you wanted to use a crate named `core`, use `cargo add core` to add it to your `Cargo.toml`
+help: consider importing this enum
+    |
+  7 + use core::option::Option;
+    |
+help: if you import `Option`, refer to it directly
+    |
+103 -             return core::option::Option::None;
+103 +             return Option::None;
+    |
+
+error[E0433]: cannot find module or crate `core` in this scope
+   --> src\lib.rs:109:9
+    |
+109 |         core::option::Option::Some(&mut self.data[start..start + width])
+    |         ^^^^ use of unresolved module or unlinked crate `core`
+    |
+    = help: if you wanted to use a crate named `core`, use `cargo add core` to add it to your `Cargo.toml`
+help: consider importing this enum
+    |
+  7 + use core::option::Option;
+    |
+help: if you import `Option`, refer to it directly
+    |
+109 -         core::option::Option::Some(&mut self.data[start..start + width])
+109 +         Option::Some(&mut self.data[start..start + width])
+    |
+
+For more information about this error, try `rustc --explain E0433`.
+error: could not compile `task` (lib) due to 8 previous errors

@@ -1,0 +1,2 @@
+C:\Users\liaofeng\Desktop\final\final\gotcha\tasks\06-cow-template  判定：PASS 9/9   (token: 输入 934 / 输出 52943，max_completion_tokens=128000)
+finish_reason=stop reasoning_tokens=48930 code_bytes=17610

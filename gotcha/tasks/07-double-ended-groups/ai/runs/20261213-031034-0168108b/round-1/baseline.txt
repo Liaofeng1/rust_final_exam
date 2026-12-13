@@ -1,0 +1,2 @@
+C:\Users\liaofeng\Desktop\final\final\gotcha\tasks\07-double-ended-groups  判定：TIMEOUT   (token: 输入 728 / 输出 33691，max_completion_tokens=128000)
+finish_reason=stop reasoning_tokens=31033 code_bytes=10031

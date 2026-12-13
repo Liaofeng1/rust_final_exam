@@ -1,0 +1,2 @@
+C:\Users\liaofeng\Desktop\final\final\gotcha\tasks\05-utf8-stream  判定：COMPILE_ERROR   (token: 输入 1178 / 输出 36303，max_completion_tokens=128000)
+finish_reason=stop reasoning_tokens=33817 code_bytes=9690

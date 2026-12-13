@@ -1,0 +1,102 @@
+{
+  "01-type-lt": {
+    "hashes": {
+      "prompt.md": "f9e84cb7d28bb840d4d1e361fcfc66f781998041b912ba0e158c00c0bc18f8e0",
+      "Cargo.toml": "4f52fee6c1e1c3c828ec59c2241aa01408f923a31165df7504a5f856280e9336",
+      "Cargo.lock": "fc69187b936e312aa4a6813b74113c8699021e003ca5f792d10d9965f74a0418",
+      "tests/hidden.rs": "13e1d48de381ca6a886056f9508f0606c02c6dc9b9303c89d13424ee0211f134",
+      "src/lib.rs": "aeee8677ca22fa83bb3733b77699da3712dd77336395e48ead3caa6da415d5a7"
+    },
+    "verdict": "PASS 3/3"
+  },
+  "02-type-eq": {
+    "hashes": {
+      "prompt.md": "0dac7c6bfb05c15ecc86fce74fd323c081c143daf6d0df0178c8ea13fbd2101f",
+      "Cargo.toml": "4f52fee6c1e1c3c828ec59c2241aa01408f923a31165df7504a5f856280e9336",
+      "Cargo.lock": "fc69187b936e312aa4a6813b74113c8699021e003ca5f792d10d9965f74a0418",
+      "tests/hidden.rs": "ff63ed21eb91692f0286571d662f8f244463f7b69dcb09e5c2b19b2c570c33c5",
+      "src/lib.rs": "e6c4b50f68cafad3bff0d5c616ff0c1b636cb45d94c531fd85acc14d3835b7ba"
+    },
+    "verdict": "PASS 3/3"
+  },
+  "03-type-mul": {
+    "hashes": {
+      "prompt.md": "072f6633060c689be43dc145ce9e75b9b39bed183f0ba02a9992c0b0aa687f77",
+      "Cargo.toml": "4f52fee6c1e1c3c828ec59c2241aa01408f923a31165df7504a5f856280e9336",
+      "Cargo.lock": "fc69187b936e312aa4a6813b74113c8699021e003ca5f792d10d9965f74a0418",
+      "tests/hidden.rs": "e900f5d38cabc477799944bdd947ac2758d217a7bd5c2c4232aef0d3ae37cdfa",
+      "src/lib.rs": "ecbda31eab49e91b486794a9d280ec96cfff2fecdba14935aa7bdb366b5cd47e"
+    },
+    "verdict": "PASS 2/2"
+  },
+  "04-lending-windows": {
+    "hashes": {
+      "prompt.md": "4410b4cc3f361a437087b388acc9a10b66f6c0e8781bfe220eec61e9a30eef92",
+      "Cargo.toml": "4f52fee6c1e1c3c828ec59c2241aa01408f923a31165df7504a5f856280e9336",
+      "Cargo.lock": "fc69187b936e312aa4a6813b74113c8699021e003ca5f792d10d9965f74a0418",
+      "tests/hidden.rs": "7b9caf97cb6cf39cce9568dc956ebc3a9aa4a71c0a208b5e43140f6c70b48144",
+      "src/lib.rs": "a6b96ad9e464fe3b2e6466a3c80311b3571a27dbbcdc2930fcc94b7153c44302"
+    },
+    "verdict": "PASS 12/12"
+  },
+  "05-utf8-stream": {
+    "hashes": {
+      "prompt.md": "b766d9225d3d88f92c760cf9150c448d1be9cb4439ece812b3632eade48f28dd",
+      "Cargo.toml": "7c48d2821f5da73708c83f5a8bedd7e59241c9b9dc413b7b1f8ad0dd5aa4f6cb",
+      "Cargo.lock": "fc69187b936e312aa4a6813b74113c8699021e003ca5f792d10d9965f74a0418",
+      "tests/hidden.rs": "f9e682ba8720599638b8cc27526898a6405add5684e95ec299c72e4b6c80ebe9",
+      "src/lib.rs": "049ec9864327b26433cc1f0095dfcc92d527306d20571390fc497cbb1c40f1fd"
+    },
+    "verdict": "PASS 9/9"
+  },
+  "06-cow-template": {
+    "hashes": {
+      "prompt.md": "ef27ad1d24547c3652502ddeaa6e6da8eb16e3c092b74d1f9d583312325b3af0",
+      "Cargo.toml": "7c48d2821f5da73708c83f5a8bedd7e59241c9b9dc413b7b1f8ad0dd5aa4f6cb",
+      "Cargo.lock": "fc69187b936e312aa4a6813b74113c8699021e003ca5f792d10d9965f74a0418",
+      "tests/hidden.rs": "0ec4b7eabfbb7a31761a8d637fd50d7f4fa2102e427c14d78e98d5b3b21f00ea",
+      "src/lib.rs": "8efb1a470dbc1e835f922e22a12fc6ff7e536a3038d154e19cced39e34dd77ca"
+    },
+    "verdict": "PASS 5/5"
+  },
+  "07-double-ended-groups": {
+    "hashes": {
+      "prompt.md": "9d9e3654eef1a7a61c38d4237f4b1775f1f0818e4893e3272c8c6d65cafba6ae",
+      "Cargo.toml": "7c48d2821f5da73708c83f5a8bedd7e59241c9b9dc413b7b1f8ad0dd5aa4f6cb",
+      "Cargo.lock": "fc69187b936e312aa4a6813b74113c8699021e003ca5f792d10d9965f74a0418",
+      "tests/hidden.rs": "9a9dab320ae9fee30aaea4e2d77bf7528766fd799aa9730acb845b183fc527e9",
+      "src/lib.rs": "24dcff25d45a6150c63f59cfc7f9df79617280f508f1e71bfc60b2ebf62f4c81"
+    },
+    "verdict": "PASS 8/8"
+  },
+  "08-type-max": {
+    "hashes": {
+      "prompt.md": "510132159ad83530f71cab7f18c2436e3bea0dd2d39108380753c2249e57fa3f",
+      "Cargo.toml": "4f52fee6c1e1c3c828ec59c2241aa01408f923a31165df7504a5f856280e9336",
+      "Cargo.lock": "fc69187b936e312aa4a6813b74113c8699021e003ca5f792d10d9965f74a0418",
+      "tests/hidden.rs": "7ef2466469acc9cca14daad7fdad03f18accfdb513a0377334e56b90088758e0",
+      "src/lib.rs": "112f2f1b9564fb2cff5eb2041bf99a26bf32f62ce932abbe1bfe366de8d19702"
+    },
+    "verdict": "PASS 3/3"
+  },
+  "09-atomic-permits": {
+    "hashes": {
+      "prompt.md": "68a7e2b8042aa423d1f3fa7fd25a40cf4f0cb355c8eda298ae0084fcf8db3b09",
+      "Cargo.toml": "7c48d2821f5da73708c83f5a8bedd7e59241c9b9dc413b7b1f8ad0dd5aa4f6cb",
+      "Cargo.lock": "fc69187b936e312aa4a6813b74113c8699021e003ca5f792d10d9965f74a0418",
+      "tests/hidden.rs": "f7a806694bda9d68de19a6bbf12dcf4978175645539c6e2a97f4fb5a669a5107",
+      "src/lib.rs": "04c6c290ffff4567fb64653ce142fc2238a1a361daf9136db09f085cbc09d0ed"
+    },
+    "verdict": "PASS 10/10"
+  },
+  "10-type-nat": {
+    "hashes": {
+      "prompt.md": "58a53d6d3ac61355e9141ad50bb2a3b198139e00c7481b2f9e2c81bd7d0c4ecb",
+      "Cargo.toml": "4f52fee6c1e1c3c828ec59c2241aa01408f923a31165df7504a5f856280e9336",
+      "Cargo.lock": "fc69187b936e312aa4a6813b74113c8699021e003ca5f792d10d9965f74a0418",
+      "tests/hidden.rs": "e7ce8436060cf1a75b72f5d2e71930421b83b26b3bc977cc0a9bb02e9bf2436b",
+      "src/lib.rs": "6618944d230fc11f79edd09325b55b13132e3fb188a6f73ffe39afb73a641102"
+    },
+    "verdict": "PASS 3/3"
+  }
+}
